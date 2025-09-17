@@ -9,7 +9,7 @@ Click nbfs://nbhost/SystemFileSystem/Templates/XML/XMLDocument.xml to edit this 
 <hibernate-configuration>
     <session-factory>
         <property name="hibernate.connection.driver_class">com.microsoft.sqlserver.jdbc.SQLServerDriver</property>
-        <property name="hibernate.connection.url">jdbc:sqlserver://A\\SQLEXPRESS:49699;databaseName={DATABASE_NAME};encrypt=true;trustServerCertificate=true</property>
+        <property name="hibernate.connection.url">jdbc:sqlserver://{HOST}:{PORT};databaseName={DATABASE_NAME};encrypt=true;trustServerCertificate=true</property>
         <property name="hibernate.connection.username">{USER_NAME}</property>
         <property name="hibernate.connection.password">{PASSWORD}</property>
         <property name="hibernate.connection.pool_size">1</property>
